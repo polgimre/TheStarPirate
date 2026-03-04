@@ -1,0 +1,23 @@
+<?php
+return [
+    "welcomelog"=> "Üdvözöllek Kalóz! Lépj be a hajód fedélzetére, és indulj portyázni a csillagok között!",
+    "username"=> "Felhasználónév",
+    "password"=> "Jelszó",
+    "login"=> "Belépés",
+    "register"=> "Regisztráció",
+    "foglalt"=> "Ez a felhasználónév vagy email már foglalt.",
+    'nav_portya' => 'Portya',
+    'nav_story' => 'Fő küldetés',
+    'nav_economy' => 'Gazdaság',
+    'welcome_title' => 'The Star Pirate',
+    'welcome_sub' => 'Egy narratív sci-fi univerzum.',
+    'raid_sub001' => 'A radar egy elhagyott roncsot jelez a ködben. Egy gyors portya mindig hoz valamit… vagy valakit.',
+    'died' => 'Meghaltál a portya során. - Újjáéledtél a bázison.',
+    'success' => 'Sikeres portya!',
+    'nothing' => 'Semmit sem találtál a roncsban.',
+    'material' => 'Anyagkészlet',
+    'startraid' => 'Portya indítása',
+    'backtobridge' => 'Vissza a hídra',
+    'nofuel' => 'Nincs elég fuel a portyához.',
+    'inventory' => 'Rakodótér',
+];

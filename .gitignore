@@ -1,0 +1,55 @@
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.local
+.env.production
+config/secrets.php
+
+# adatbázis config ha benne van jelszó
+config/db.php
+
+# =========================
+# Database
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Cache / temp
+# =========================
+cache/
+tmp/
+temp/
+
+# =========================
+# Node (ha tailwindet használsz)
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE files
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Build
+# =========================
+dist/
+build/

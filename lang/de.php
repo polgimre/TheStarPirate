@@ -1,0 +1,23 @@
+<?php
+return [
+    "welcomelog"=> "Willkommen, Pirat! Steige an Bord deines Schiffes und segle unter den Sternen!",
+    "username"=> "Benutzername",
+    "password"=> "Passwort",
+    "login"=> "Anmelden",
+    "register"=> "Registrieren",
+    "foglalt"=> "Dieser Benutzername oder Email-Adresse ist bereits vergeben.",
+    'nav_portya' => 'Plünderung',
+    'nav_story' => 'Hauptmission',
+    'nav_economy' => 'Wirtschaft',
+    'welcome_title' => 'The Star Pirate',
+    'welcome_sub' => 'Ein narratives Sci‑Fi‑Universum.',
+    'raid_sub001' => 'Das Radar zeigt ein verlassenes Wrack im Nebel. Eine schnelle Plünderung bringt immer etwas… oder jemanden.',
+    'died' => 'Du bist während der Plünderung gestorben. – Du wurdest auf der Basis wiederbelebt.',
+    'success' => 'Plünderung erfolgreich!',
+    'nothing' => 'Im Wrack wurde nichts gefunden.',
+    'material' => 'Materialbestand',
+    'startraid' => 'Plünderung starten',
+    'backtobridge' => 'Zurück zur Brücke',
+    'nofuel' => 'Nicht genug Treibstoff für die Plünderung.',
+    'inventory' => 'Inventar',
+];

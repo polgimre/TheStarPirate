@@ -1,0 +1,23 @@
+<?php
+return [
+    "welcomelog"=> "Welcome, Pirate! Step aboard your ship and set sail among the stars!",
+    "username"=> "Username",
+    "password"=> "Password",
+    "login"=> "Login",
+    "register"=> "Register",
+    "foglalt"=> "This username or email is already taken.",
+    'nav_portya' => 'Raid',
+    'nav_story' => 'Main Mission',
+    'nav_economy' => 'Economy',
+    'welcome_title' => 'The Star Pirate',
+    'welcome_sub' => 'A narrative sci-fi universe.',
+    'raid_sub001' => 'The radar is picking up an abandoned wreck in the fog. A quick raid always brings something… or someone.',
+    'died' => 'You died on the raid — you’ve respawned at the base.',
+    'success' => 'Successful raid!',
+    'nothing' => 'Nothing found on the wreck.',
+    'material' => 'Material inventory',
+    'startraid' => 'Launch raid',
+    'backtobridge' => 'Back to the bridge',
+    'nofuel' => 'Not enough fuel for the raid.',
+    'inventory' => 'Inventory',
+];
